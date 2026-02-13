@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact - Vj Knowledge Vault</title>
+
+<style>
+
+/* ===== GENERAL ===== */
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4fbfc;
+    color:#333;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    background:rgba(0,160,170,0.08);
+    backdrop-filter: blur(12px);
+    border-bottom:1px solid rgba(0,160,170,0.2);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:600;
+    color:#0097a7;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:30px;
+    color:#444;
+    font-weight:500;
+}
+
+nav a.active{
+    color:#0097a7;
+    font-weight:600;
+}
+
+.login-btn{
+    margin-left:30px;
+    padding:8px 20px;
+    border-radius:20px;
+    background:#00acc1;
+    color:white !important;
+    font-weight:600;
+}
+
+.login-btn:hover{
+    background:#00838f;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+.page-title h1{
+    color:#0097a7;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-container{
+    width:60%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.contact-container input,
+.contact-container textarea{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border-radius:8px;
+    border:1px solid #ddd;
+    font-size:14px;
+}
+
+.contact-container textarea{
+    resize:none;
+    height:120px;
+}
+
+/* button */
+.contact-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:#00acc1;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.contact-btn:hover{
+    background:#00838f;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0097a7;
+    color:white;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Vj Knowledge Vault</div>
+
+<div class="nav-links">
+<a href="{% url 'Home' %}">Home</a>
+<a href="{% url 'Books' %}">Books</a>
+<a href="{% url 'Cart' %}">Cart</a>
+<a href="#" class="active">Contact</a>
+<a href="#" class="login-btn">Login</a>
+</div>
+</nav>
+
+<section class="page-title">
+<h1>Contact Us</h1>
+<p>We’d love to hear from you</p>
+</section>
+
+<div class="contact-container">
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<button class="contact-btn">Send Message</button>
+</form>
+</div>
+
+<footer>
+© 2026 Vj Knowledge Vault
+</footer>
+
+</body>
+</html>
